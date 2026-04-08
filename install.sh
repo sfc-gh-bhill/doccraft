@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Braedon Hill
+
 # ─────────────────────────────────────────────────────────────────
 # doccraft installer
 # Copies all doccraft skills into ~/.snowflake/cortex/skills/
